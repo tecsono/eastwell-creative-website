@@ -1,0 +1,21 @@
+/
+  Cache-Control: no-cache, max-age=0, must-revalidate
+
+/index
+  Cache-Control: no-cache, max-age=0, must-revalidate
+
+/index.html
+  Cache-Control: no-cache, max-age=0, must-revalidate
+
+/404
+  Cache-Control: no-cache, max-age=0, must-revalidate
+
+/404.html
+  Cache-Control: no-cache, max-age=0, must-revalidate
+
+/site.js
+  Cache-Control: no-cache, max-age=0, must-revalidate
+
+/_astro/site.f5fb8b9d.css
+  Cache-Control: no-cache, max-age=0, must-revalidate
+
